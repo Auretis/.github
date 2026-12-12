@@ -1,0 +1,2 @@
+# .github
+Auretis org profile
